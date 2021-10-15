@@ -1,4 +1,4 @@
-Welcome to the BachelorGUI wiki!
+Willkommen auf der Wiki-Seite der Uran-Thorium-GUI, welche im Rahmen einer Bachelorarbeit am Institut für Umweltphysik in Heidelberg entwickelt wurde.
 
 ## Erklärung der verschiedenen Tabs
 
