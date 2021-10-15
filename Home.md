@@ -1,4 +1,4 @@
-Willkommen auf der Wiki-Seite der Uran-Thorium-GUI, welche im Rahmen einer Bachelorarbeit am Institut für Umweltphysik in Heidelberg entwickelt wurde.
+Willkommen auf der Wiki-Seite der Uran-Thorium-GUI, welche im Rahmen einer Bachelorarbeit am Institut für Umweltphysik in Heidelberg entwickelt wurde. Das Programm kann [hier](https://github.com/zebleck/BachelorGUI/blob/master/dist/GUI/UTh%20Data%20Analysis.exe) heruntergeladen werden.
 
 ## Erklärung der verschiedenen Tabs
 
