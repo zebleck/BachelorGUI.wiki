@@ -1,0 +1,1 @@
+Auf dieser Seite wird beschrieben, wie man die GUI benutzen kann.
